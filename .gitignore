@@ -1,0 +1,18 @@
+# Environment variables
+.env
+
+# Docker volumes
+postgres_data/
+nocodb_data/
+n8n_data/
+metabase_data/
+
+# Backups
+*.sql
+backup/
+
+# Logs
+*.log
+
+#Data
+data/
