@@ -29,8 +29,8 @@ services:
       - NC_DISABLE_SUPPORT_CHAT=true
       - NC_AUTH_JWT_SECRET=change-this-secret-key
       # Admin bootstrap (local auth)
-      - NC_ADMIN_EMAIL=admin@example.com
-      - NC_ADMIN_PASSWORD=admin123
+      #- NC_ADMIN_EMAIL=admin@example.com
+      #- NC_ADMIN_PASSWORD=admin123
     volumes:
       - ./data/nocodb:/usr/app/data
     networks:
